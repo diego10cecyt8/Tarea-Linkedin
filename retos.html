@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Retos & KPIs | LinkedIn Rewards+ - Sales Solutions Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;}
+    body { background-color: #f3f2ef; color: #1e1e1e;}
+    .app-shell { display: flex; min-height: 100vh;}
+    .sidebar { width: 270px; background-color: #0a66c2; color: #ffffff; padding: 20px 18px; display: flex; flex-direction: column; gap: 20px;}
+    .logo-area { display: flex; align-items: center; gap: 8px;}
+    .logo-linkedin { width: 32px; height: 32px; border-radius: 8px; background: #ffffff; display: flex; align-items: center; justify-content: center;}
+    .logo-linkedin svg { width: 20px; height: 20px;}
+    .app-title { font-size: 18px; font-weight: 700;}
+    .subtitle { font-size: 11px; opacity: 0.8;}
+    .user-card { background-color: rgba(255,255,255,0.08); border-radius:12px; padding: 12px; font-size:13px;}
+    .user-name { font-weight:600; margin-bottom:2px;}
+    .user-role { font-size:12px; opacity:0.9; margin-bottom:2px;}
+    .user-level { font-size:12px; margin-top:4px;}
+    .chips-row { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px;}
+    .chip { font-size: 11px; padding: 4px 8px; border-radius: 999px; background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.15);}
+    .nav-title { font-size:12px; text-transform:uppercase; letter-spacing:0.08em; opacity:0.8; margin-bottom:6px;}
+    .nav { display: flex; flex-direction: column; gap: 4px; font-size:14px;}
+    .nav-btn { width:100%; text-align:left; padding:8px 10px; border-radius:8px; border:none; background:transparent; color:#ffffff; cursor:pointer; display:flex; align-items:center; justify-content:space-between; transition: background 0.15s; text-decoration:none;}
+    .nav-btn.active, .nav-btn[aria-current="page"] { background-color: #ffffff; color:#0a66c2; font-weight:600;}
+    .nav-btn:hover { background-color: rgba(255,255,255,0.12); transform: translateY(-1px);}
+    .nav span.badge { font-size: 11px; background-color: rgba(255,255,255,0.1); padding: 1px 6px; border-radius: 999px;}
+    .sidebar-footer { margin-top: auto; font-size: 11px; opacity: 0.8;}
+    .main { flex:1; padding:18px 22px; display:flex; flex-direction:column; gap:16px;}
+    .top-bar-title { font-size: 18px; font-weight: 700;}
+    .top-bar-subtitle { font-size: 12px; color: #666; margin-top: 3px;}
+    .grid-2 { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:14px;}
+    .card { background: #fff; border-radius: 14px; padding: 14px; box-shadow: 0 1px 3px rgba(15,23,42,0.07); border: 1px solid #e1e4e8;}
+    .card-title { font-size:14px; font-weight:600; margin-bottom:4px; display:flex; justify-content:space-between; align-items:center; gap:8px;}
+    .card-subtitle { font-size:12px; color:#666; margin-bottom:8px;}
+    .badge-pill { padding:3px 7px; border-radius:999px; font-size:10px; background:#e8f3ff; color:#0a66c2; font-weight:600;}
+    .pill-green { background:#e7f6ec; color:#178a3d;}
+    .divider { height:1px; background:#e5e7eb; margin:8px 0;}
+    .small-text { font-size:11px; color: #666;}
+    .list { list-style: none; margin-top: 6px; display: flex; flex-direction: column; gap: 4px; font-size: 12px;}
+    .list li { display: flex; gap: 6px; align-items: flex-start; }
+    .list li::before { content: "•"; color: #0a66c2; margin-top: 1px; }
+    @media (max-width:980px){.app-shell{flex-direction:column;}.sidebar{width:100%;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px;}.sidebar-footer{display:none;}.main{padding:14px;}.grid-2{grid-template-columns:minmax(0,1fr);}}
+  </style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="logo-area">
+      <span class="logo-linkedin">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#0A66C2"/><path fill="#fff" d="M10.09 27h3.72V15.05h-3.72V27zm1.86-13.7a2.15 2.15 0 1 1 0-4.3 2.15 2.15 0 0 1 0 4.3zM17.64 27h3.72v-5.79c0-1.37.03-3.13 1.91-3.13 1.9 0 1.9 1.55 1.9 3.23V27h3.72v-6.22c0-2.96-.63-5.24-4.05-5.24A3.5 3.5 0 0 0 17.64 19V27z"/></svg>
+      </span>
+      <div>
+        <div class="app-title">LinkedIn Rewards+</div>
+        <div class="subtitle">Programa de Recompensa Total</div>
+      </div>
+    </div>
+    <div class="user-card">
+      <div class="user-name">Sales Solutions Manager</div>
+      <div class="user-role">LinkedIn · B2B Sales Solutions</div>
+      <div class="user-level">
+        Nivel actual: <strong id="sidebar-level-label">Challenger</strong>
+      </div>
+      <div class="chips-row">
+        <span class="chip">Gamificación</span>
+        <span class="chip">Corto · Mediano · Largo</span>
+        <span class="chip">Recompensa total</span>
+      </div>
+    </div>
+    <div>
+      <div class="nav-title">Pantallas</div>
+      <nav class="nav">
+        <a href="index.html" class="nav-btn">Dashboard <span class="badge">Inicio</span></a>
+        <a href="retos.html" class="nav-btn active" aria-current="page">Retos & KPIs</a>
+        <a href="recompensas.html" class="nav-btn">Recompensas <span class="badge">C/M/L plazo</span></a>
+        <a href="carrera.html" class="nav-btn">Carrera & Crecimiento</a>
+        <a href="bienestar.html" class="nav-btn">Bienestar</a>
+        <a href="ejemplo.html" class="nav-btn">Ejemplo de uso</a>
+        <a href="roi.html" class="nav-btn">Costos & ROI</a>
+      </nav>
+    </div>
+    <div class="sidebar-footer">
+      Versión prototipo · Uso académico<br>App de demostración para programa de Recompensa Total LinkedIn.
+    </div>
+  </aside>
+  <main class="main">
+    <header class="top-bar">
+      <div>
+        <div class="top-bar-title">Retos y KPIs</div>
+        <div class="top-bar-subtitle">Desafíos activos, indicadores y metas gamificadas para tu éxito comercial.</div>
+      </div>
+    </header>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">Retos comerciales <span class="badge-pill">Gamificación</span></div>
+        <ul class="list">
+          <li><strong>Quota Hero</strong> — Logra el 100% de la cuota este mes.</li>
+          <li><strong>Growth Master</strong> — Ejecuta mínimo 2 upsells con clientes actuales.</li>
+          <li><strong>Navigator Ambassador</strong> — Capacita a 3 clientes en Sales Navigator.</li>
+        </ul>
+        <div class="divider"></div>
+        <div class="small-text">Cada reto incrementa tus puntos y desbloquea recompensas inmediatas y de desarrollo profesional.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Retos de cultura y colaboración <span class="badge-pill pill-green">Valores</span></div>
+        <ul class="list">
+          <li><strong>Members First</strong> — Documenta 2 casos de priorización al cliente.</li>
+          <li><strong>Relationships Matter</strong> — Sé mentor de un nuevo integrante del equipo.</li>
+          <li><strong>Open & Constructive</strong> — Da feedback estructurado en 3 reuniones clave.</li>
+        </ul>
+        <div class="divider"></div>
+        <div class="small-text">Premios: visibilidad interna, insignias y mentoría directa con líderes.</div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">KPIs monitoreados</div>
+        <div class="card-subtitle">Indicadores clave de desempeño comercial.</div>
+        <ul class="list">
+          <li>Cumplimiento de cuota mensual y trimestral.</li>
+          <li>Adquisición de nuevas cuentas y crecimiento ARR.</li>
+          <li>Retención de clientes y renovaciones.</li>
+          <li>NPS promedio de tu portafolio.</li>
+          <li>Adopción y uso activo de Sales Navigator.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Indicadores de bienestar</div>
+        <div class="card-subtitle">Equilibrio entre resultados y salud laboral.</div>
+        <ul class="list">
+          <li>Horas promedio de trabajo semanal.</li>
+          <li>Carga de reuniones diaria.</li>
+          <li>Uso de días libres y pausas activas.</li>
+          <li>Participación en retos de bienestar.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

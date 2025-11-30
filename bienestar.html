@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bienestar | LinkedIn Rewards+ - Sales Solutions Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Font, CSS igual que Dashboard -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;}
+    body { background-color: #f3f2ef; color: #1e1e1e; }
+    .app-shell { display: flex; min-height: 100vh; }
+    .sidebar { width: 270px; background-color: #0a66c2; color: #ffffff; padding: 20px 18px; display: flex; flex-direction: column; gap: 20px; }
+    .logo-area { display: flex; align-items: center; gap: 8px; }
+    .logo-linkedin { width: 32px; height: 32px; border-radius: 8px; background: #ffffff; display: flex; align-items: center; justify-content: center;}
+    .logo-linkedin svg { width: 20px; height: 20px; }
+    .app-title { font-size: 18px; font-weight: 700; line-height: 1.2; }
+    .subtitle { font-size: 11px; opacity: 0.8; }
+    .user-card { background-color: rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 12px 12px; font-size: 13px; }
+    .user-name { font-weight: 600; margin-bottom: 2px; }
+    .user-role { font-size: 12px; opacity: 0.9; margin-bottom: 2px; }
+    .user-level { font-size: 12px; margin-top: 4px; }
+    .chips-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .chip { font-size: 11px; padding: 4px 8px; border-radius: 999px; background-color: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.15); }
+    .nav-title { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.8; margin-bottom: 6px; }
+    .nav { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+    .nav-btn { width: 100%; text-align: left; padding: 8px 10px; border-radius: 8px; border: none; background: transparent; color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: background 0.15s ease, transform 0.06s ease; text-decoration: none; }
+    .nav-btn.active, .nav-btn[aria-current="page"] { background-color: #ffffff; color: #0a66c2; font-weight: 600; }
+    .nav-btn:hover { background-color: rgba(255, 255, 255, 0.12); transform: translateY(-1px);}
+    .nav span.badge { font-size: 11px; background-color: rgba(255,255,255,0.1); padding: 1px 6px; border-radius: 999px; }
+    .sidebar-footer { margin-top: auto; font-size: 11px; opacity: 0.8; }
+    .main { flex: 1; padding: 18px 22px; display: flex; flex-direction: column; gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;}
+    .card { background-color: #ffffff; border-radius: 14px; padding: 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.07); border: 1px solid #e1e4e8;}
+    .card-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center; gap: 8px;}
+    .card-subtitle { font-size: 12px; color: #666; margin-bottom: 8px;}
+    .divider { height: 1px; background-color: #e5e7eb; margin: 8px 0;}
+    .small-text { font-size: 11px; color: #666;}
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .tag { font-size: 10px; padding: 4px 7px; border-radius: 999px; border: 1px solid #e1e4e8; background-color: #f9fafb; }
+    .list { list-style: none; margin-top: 6px; display: flex; flex-direction: column; gap: 4px; font-size: 12px;}
+    .list li { display: flex; gap: 6px; align-items: flex-start; }
+    .list li::before { content: "•"; color: #0a66c2; margin-top: 1px; }
+    @media (max-width: 980px) { .app-shell { flex-direction: column; } .sidebar { width: 100%; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px; } .sidebar-footer { display: none; } .main { padding: 14px; } .grid-2 { grid-template-columns: minmax(0, 1fr);}}
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="logo-area">
+        <span class="logo-linkedin">
+          <!-- Logo LinkedIn SVG -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="8" fill="#0A66C2"/><path fill="#fff" d="M10.09 27h3.72V15.05h-3.72V27zm1.86-13.7a2.15 2.15 0 1 1 0-4.3 2.15 2.15 0 0 1 0 4.3zM17.64 27h3.72v-5.79c0-1.37.03-3.13 1.91-3.13 1.9 0 1.9 1.55 1.9 3.23V27h3.72v-6.22c0-2.96-.63-5.24-4.05-5.24A3.5 3.5 0 0 0 17.64 19V27z"/></svg>
+        </span>
+        <div>
+          <div class="app-title">LinkedIn Rewards+</div>
+          <div class="subtitle">Programa de Recompensa Total</div>
+        </div>
+      </div>
+      <div class="user-card">
+        <div class="user-name">Sales Solutions Manager</div>
+        <div class="user-role">LinkedIn · B2B Sales Solutions</div>
+        <div class="user-level">
+          Nivel actual: <strong id="sidebar-level-label">Challenger</strong>
+        </div>
+        <div class="chips-row">
+          <span class="chip">Gamificación</span>
+          <span class="chip">Corto · Mediano · Largo</span>
+          <span class="chip">Recompensa total</span>
+        </div>
+      </div>
+      <div>
+        <div class="nav-title">Pantallas</div>
+        <nav class="nav">
+          <a href="index.html" class="nav-btn">Dashboard <span class="badge">Inicio</span></a>
+          <a href="retos.html" class="nav-btn">Retos & KPIs</a>
+          <a href="recompensas.html" class="nav-btn">Recompensas <span class="badge">C/M/L plazo</span></a>
+          <a href="carrera.html" class="nav-btn">Carrera & Crecimiento</a>
+          <a href="bienestar.html" class="nav-btn active" aria-current="page">Bienestar</a>
+          <a href="ejemplo.html" class="nav-btn">Ejemplo de uso</a>
+          <a href="roi.html" class="nav-btn">Costos & ROI</a>
+        </nav>
+      </div>
+      <div class="sidebar-footer">
+        Versión prototipo · Uso académico<br>
+        App de demostración para programa de Recompensa Total LinkedIn.
+      </div>
+    </aside>
+    <main class="main">
+      <header class="top-bar" style="margin-bottom: 20px;">
+        <div>
+          <div class="top-bar-title">
+            Bienestar · Salud y Equilibrio Laboral
+          </div>
+          <div class="top-bar-subtitle">
+            Indicadores de bienestar integral, retos activos y recomendaciones personalizadas para tu desarrollo.
+          </div>
+        </div>
+      </header>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Retos de bienestar</div>
+          <div class="card-subtitle">Desafíos para mantener tu bienestar y sostenibilidad profesional.</div>
+          <ul class="list">
+            <li><strong>Smart Work</strong> — Cumplir metas sin exceder 45 horas semanales.</li>
+            <li><strong>Wellness Streak</strong> — Completar 10 días con pausas activas y cierre puntual.</li>
+            <li><strong>Digital Detox</strong> — Desconectarse totalmente en 1 día libre programado.</li>
+          </ul>
+          <div class="divider"></div>
+          <div class="small-text">
+            Estos retos otorgan puntos y promueven prácticas saludables alineadas al bienestar integral del colaborador.
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Resumen de bienestar</div>
+          <div class="card-subtitle">Indicadores clave para tu salud laboral.</div>
+          <ul class="list">
+            <li>Horas promedio de trabajo semanal: <strong>42h</strong> <span class="tag" style="margin-left:8px;">Objetivo: ≤45h</span></li>
+            <li>Días libres usados este trimestre: <strong>4</strong></li>
+            <li>Retos de bienestar completados: <strong>2</strong></li>
+            <li>Estado actual: <span class="tag" style="background: #e7f6ec; color: #178a3d;">Equilibrado</span></li>
+          </ul>
+          <div class="divider"></div>
+          <div class="small-text">
+            <span style="color:#b91c1c;">Alerta:</span> Si superas 50h/semana, recibirás recomendaciones específicas para evitar burnout.
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
